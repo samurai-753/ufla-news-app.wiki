@@ -74,7 +74,10 @@ Ao apertar o ícone em formato de balão ou na barra "Comentar", é possível fa
 
 <p align="center">
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_dados.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_dados_1.jpeg" width="350" height="600">
+</kbd>
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_dados_2.jpeg" width="350" height="600">
 </kbd>
 </p>
 

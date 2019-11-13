@@ -6,7 +6,7 @@ Bem vindo ao UFLANews Wiki. Aqui está um guia de uso do aplicativo UFLANews. Es
 
 <p align="center">
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_login.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_login.jpeg" width="300" height="550">
 </kbd>
 </p>
 
@@ -19,7 +19,7 @@ Caso você não esteja cadastrado no sistema, você pode se cadastrar apertando 
 
 <p align="center">
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_cadastro.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_cadastro.jpeg" width="300" height="550">
 </kbd>
 </p>
 
@@ -32,10 +32,10 @@ Caso ocorra algum erro durante o cadastro, o aplicativo irá informá-lo sobre e
 
 <p align="center">
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_feed_1.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_feed_1.jpeg" width="300" height="550">
 </kbd>
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_busca.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_busca.jpeg" width="300" height="550">
 </kbd>
 </p>
 
@@ -54,10 +54,10 @@ Ao apertar o ícone em formato de balão, na imagem do boletim ou no título do 
 
 <p align="center">
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_viz_1.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_viz_1.jpeg" width="300" height="550">
 </kbd>
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_viz_2.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_viz_2.jpeg" width="300" height="550">
 </kbd>
 </p>
 
@@ -74,10 +74,10 @@ Ao apertar o ícone em formato de balão ou na barra "Comentar", é possível fa
 
 <p align="center">
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_dados_1.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_dados_1.jpeg" width="300" height="550">
 </kbd>
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_dados_2.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_dados_2.jpeg" width="300" height="550">
 </kbd>
 </p>
 
@@ -89,7 +89,7 @@ Abaixo, em "Atualizar Dados", é possivel modificar os dados cadastrados ou envi
 
 <p align="center">
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_publicador.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_publicador.jpeg" width="300" height="550">
 </kbd>
 </p>
 
@@ -102,7 +102,7 @@ Um botão, ao lado dos seguidores será exibido, com as opções "Seguir", uma v
 
 <p align="center">
 <kbd>
-    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_lista.jpeg" width="350" height="600">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_lista.jpeg" width="300" height="550">
 </kbd>
 </p>
 

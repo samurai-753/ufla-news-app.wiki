@@ -94,7 +94,7 @@ Abaixo, em "Atualizar Dados", é possivel modificar os dados cadastrados ou envi
 </p>
 
 
-Será exibido a imagem do publicador, imagem de capa, quantidade de seguidores que este tem e uma lista de boletins publicados por ele. Para todo boletim, as configurações e funcionalidades de sarão identicas à que é exibida na *Tela principal*.
+Será exibido a imagem do publicador, imagem de capa, quantidade de seguidores que este tem e uma lista de boletins publicados por ele. Para todo boletim, as configurações e funcionalidades de serão idênticas à que é exibida na *Tela principal*.
 
 Um botão, ao lado dos seguidores será exibido, com as opções "Seguir", uma vez que você não siga aquele publicador e "Deixar de seguir", para o caso em que você siga o publicador.
 

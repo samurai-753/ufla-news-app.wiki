@@ -4,8 +4,9 @@ Bem vindo ao UFLANews Wiki. Aqui está um guia de uso do aplicativo UFLANews. Es
 
 ## Tela de login (Inicial)
 
-
-![tela_login](https://github.com/samurai-753/ufla-news-app/blob/master/documentacao/prototipo/1_Cadastro.png)
+<p align="center">
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_login.jpeg" width="350" height="600">
+</p>
 
 Caso você já seja cadastrado no aplicativo, você pode acessar sua conta digitando seu e-mail no campo "E-mail" e sua senha no campo "Senha". Após isso, basta apertar o botão "ENTRAR". Caso ocorra algum erro, o aplicativo o informará sobre ele e sobre como proceder.
 
@@ -13,6 +14,12 @@ Caso você não esteja cadastrado no sistema, você pode se cadastrar apertando 
 
 
 ## Tela de cadastro
+
+<p align="center">
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_cadastro.jpeg" width="350" height="600">
+</kbd>
+</p>
 
 O aplicativo solicitará seu nome de usuário, e-mail e senha, além de pedir que confirme a senha. Após preencher os campos, basta apertar o botão "CADASTRAR". Após realizar o cadastro você será direcionado para a *Tela principal*.
 

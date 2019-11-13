@@ -5,7 +5,9 @@ Bem vindo ao UFLANews Wiki. Aqui está um guia de uso do aplicativo UFLANews. Es
 ## Tela de login (Inicial)
 
 <p align="center">
+<kbd>
     <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_login.jpeg" width="350" height="600">
+</kbd>
 </p>
 
 Caso você já seja cadastrado no aplicativo, você pode acessar sua conta digitando seu e-mail no campo "E-mail" e sua senha no campo "Senha". Após isso, basta apertar o botão "ENTRAR". Caso ocorra algum erro, o aplicativo o informará sobre ele e sobre como proceder.
@@ -27,6 +29,17 @@ Caso ocorra algum erro durante o cadastro, o aplicativo irá informá-lo sobre e
 
 ## Tela principal
 
+
+<p align="center">
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_feed_1.jpeg" width="350" height="600">
+</kbd>
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_busca.jpeg" width="350" height="600">
+</kbd>
+</p>
+
+
 Nesta tela são exibidas os boletins eletrônicos ordenados decrescentemente por data. Inicialmente, apenas a primeira seção é exibida, porém é possível navegar entre as seções apertando as setas presentes no boletim ou deslizando o dedo sobre a seção (movendo-o para a direita ou esquerda).
 
 É possível também curtir (ou descurtir) o boletim, apertando o botão em formato de coração.
@@ -39,6 +52,17 @@ Ao apertar o ícone em formato de balão, na imagem do boletim ou no título do 
 
 ## Tela de visualização de boletim
 
+<p align="center">
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_viz_1.jpeg" width="350" height="600">
+</kbd>
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_viz_2.jpeg" width="350" height="600">
+</kbd>
+</p>
+
+
+
 Nessa tela são exibidos todos os dados de um boletim eletrônico, incluindo os comentários. Inicialmente, apenas a primeira seção é exibida, porém é possível navegar entre as seções apertando as setas presentes no boletim ou deslizando o dedo sobre a seção (movendo-o para a direita ou esquerda).
 
 É possível também curtir (ou descurtir) o boletim, apertando o botão em formato de coração.
@@ -47,17 +71,38 @@ Ao apertar o ícone em formato de balão ou na barra "Comentar", é possível fa
 
 ## Tela de perfil
 
+
+<p align="center">
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_dados.jpeg" width="350" height="600">
+</kbd>
+</p>
+
 Visualização da sua imagem de perfil, quantidade de publicadores seguidos e ao lado deste, é possivel acessar os publicadores (*Tela de listagem de publicadores*) no botão Listar.
 
 Abaixo, em "Atualizar Dados", é possivel modificar os dados cadastrados ou enviar uma nova foto. Para finalizar as alterações,  é necessário apertar o botão Confirmar as alterações.
 
 ## Tela do publicador
 
+<p align="center">
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_publicador.jpeg" width="350" height="600">
+</kbd>
+</p>
+
+
 Será exibido a imagem do publicador, imagem de capa, quantidade de seguidores que este tem e uma lista de boletins publicados por ele. Para todo boletim, as configurações e funcionalidades de sarão identicas à que é exibida na *Tela principal*.
 
 Um botão, ao lado dos seguidores será exibido, com as opções "Seguir", uma vez que você não siga aquele publicador e "Deixar de seguir", para o caso em que você siga o publicador.
 
 ## Tela de listagem de publicadores
+
+<p align="center">
+<kbd>
+    <img src="https://github.com/samurai-753/ufla-news-app/wiki/telas/tela_lista.jpeg" width="350" height="600">
+</kbd>
+</p>
+
 
 Serão exibidos todos os publicadores que você segue. Você pode acessar qualquer um dos publicadores ao apertar em um publicador.
 

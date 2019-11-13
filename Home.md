@@ -1,5 +1,7 @@
 # UFLANews Wiki
 
+![alt_text](https://github.com/samurai-753/ufla-news-app/blob/master/documentacao/prototipo/1_Cadastro.png)
+
 Bem vindo ao UFLANews Wiki. Aqui está um guia de uso do aplicativo UFLANews. Este é um tutorial para o uso de cada uma das telas desenvolvidas, citando suas funcionalidades e recursos. Para instalação do aplicativo, leia o tutorial presente em nossa página principal: [UFLANewsApp](https://github.com/samurai-753/ufla-news-app)
 
 ## Tela de login (Inicial)
